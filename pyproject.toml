@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "neat-metric-collector"
+version = "0.6.3"
+description = "Lightweight Python CLI utility (9061c4) for metric collector with clean stdout formatting."
+authors = [{ name = "cooperwallace-code71" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+dependencies = []
+
+[project.scripts]
+metric-collector = "metric_collector.cli:main"
