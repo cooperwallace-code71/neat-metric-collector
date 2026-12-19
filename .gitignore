@@ -1,0 +1,11 @@
+# cooperwallace-code71 local ignores (9061c4)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+*.log
+.ruff_cache/
